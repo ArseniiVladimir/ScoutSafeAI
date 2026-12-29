@@ -1,0 +1,7 @@
+
+streamlit
+google-genai
+Pillow
+reportlab
+arabic-reshaper
+python-bidi
